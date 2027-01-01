@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\" D:\\\\Emisam\\\\Projects\\\\react-mfe-architecture\\\\node_modules\\\\.pnpm\\\\typescript@6.0.3\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project D:\\\\Emisam\\\\Projects\\\\react-mfe-architecture\\\\apps\\\\finance\\\\node_modules\\\\.federation\\\\tsconfig.aa51a13768b9fc4421c22d2340b113f7.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "\"C:\\\\Program Files\\\\nodejs\\\\node.exe\" D:\\Emisam\\Projects\\react-mfe-architecture\\node_modules\\.pnpm\\typescript@6.0.3\\node_modules\\typescript\\bin\\tsc --project D:\\Emisam\\Projects\\react-mfe-architecture\\apps\\finance\\node_modules\\.federation\\tsconfig.aa51a13768b9fc4421c22d2340b113f7.json"
+    },
+    "timestamp": 1798803512722
+  }
+}
