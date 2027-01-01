@@ -1,20 +1,14 @@
 
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { ButtonProps as MuiButtonProps } from "@mui/material/Button";
 
 export type ButtonVariant =
-    | "primary"
-    | "secondary"
-    | "outline"
-    | "danger"
-    | "ghost";
+  | "contained"
+  | "outlined"
+  | "text";
 
-export type ButtonSize = "sm" | "md" | "lg";
+export type ButtonSize = "small" | "medium" | "large";
 
-export interface ButtonProps
-    extends ButtonHTMLAttributes<HTMLButtonElement> {
-    variant?: ButtonVariant;
-    size?: ButtonSize;
-    loading?: boolean;
-    fullWidth?: boolean;
-    children: ReactNode;
+export interface ButtonProps extends MuiButtonProps {
+  loading?: boolean;
+  fullWidth?: boolean;
 }

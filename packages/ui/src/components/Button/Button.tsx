@@ -1,35 +1,46 @@
 
+import MuiButton from "@mui/material/Button";
+import CircularProgress from "@mui/material/CircularProgress";
+
 import type { ButtonProps } from "./Button.types";
 
 const Button = ({
-    variant = "primary",
-    size = "md",
+    variant = "contained",
+    size = "medium",
+    color = "primary",
     loading = false,
+    disabled = false,
     fullWidth = false,
-    disabled,
     children,
-    className = "",
+    startIcon,
+    endIcon,
     ...props
 }: ButtonProps) => {
-    const classes = [
-        "repo-btn",
-        `repo-btn--${variant}`,
-        `repo-btn--${size}`,
-        fullWidth ? "repo-btn--full-width" : "",
-        className,
-    ]
-        .filter(Boolean)
-        .join(" ");
-
     return (
-        <button
-            {...props}
-            className={classes}
+        <MuiButton
+            variant={variant}
+            size={size}
+            color={color}
             disabled={disabled || loading}
-            aria-busy={loading}
+            fullWidth={fullWidth}
+            startIcon={
+                loading ? undefined : startIcon
+            }
+            endIcon={
+                loading ? undefined : endIcon
+            }
+            {...props}
         >
-            {loading ? "Loading..." : children}
-        </button>
+            {loading && (
+                <CircularProgress
+                    size={18}
+                    color="inherit"
+                    sx={{ mr: 1 }}
+                />
+            )}
+
+            {children}
+        </MuiButton>
     );
 };
 
