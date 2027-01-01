@@ -1,0 +1,67 @@
+.repo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.repo-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Variants */
+.repo-btn--primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.repo-btn--primary:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.repo-btn--secondary {
+    background: #64748b;
+    color: #ffffff;
+}
+
+.repo-btn--outline {
+    background: transparent;
+    border-color: #cbd5e1;
+    color: #334155;
+}
+
+.repo-btn--danger {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.repo-btn--ghost {
+    background: transparent;
+    color: #334155;
+}
+
+/* Sizes */
+.repo-btn--sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.repo-btn--md {
+    padding: 9px 16px;
+    font-size: 14px;
+}
+
+.repo-btn--lg {
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+.repo-btn--full-width {
+    width: 100%;
+}
